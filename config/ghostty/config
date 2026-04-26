@@ -7,7 +7,7 @@ adjust-cell-height = 2
 theme = Github Dark High Contrast
 
 # --- Window and Appearance ---
-# background-image = /Users/tourist99/WallPaper/ziling_1.png
+# background-image = /Users/YOUR_USERNAME/WallPaper/ziling_1.png
 background-opacity = 0.6
 background-blur-radius = 8
 macos-titlebar-style = transparent

@@ -3,7 +3,7 @@
         "key": "shift+enter",
         "command": "workbench.action.terminal.sendSequence",
         "args": {
-            "text": "\r"
+            "text": "\u001b\r"
         },
         "when": "terminalFocus"
     }
