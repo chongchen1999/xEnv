@@ -1,0 +1,114 @@
+{
+    "editor.accessibilitySupport": "off",
+    "editor.fontSize": 13,
+    "editor.inlayHints.enabled": "offUnlessPressed",
+    "editor.formatOnSave": true,
+    "editor.minimap.size": "fill",
+    "editor.unicodeHighlight.ambiguousCharacters": false,
+    "extensions.ignoreRecommendations": true,
+    "database-client.autoSync": true,
+    "git.ignoreMissingGitWarning": true,
+    "C_Cpp.intelliSenseEngine": "disabled",
+    "clangd.arguments": [
+        "",
+        "--compile-commands-dir=${workspaceFolder}/build"
+    ],
+    "explorer.confirmDragAndDrop": false,
+    "remote.autoForwardPortsSource": "hybrid",
+    "cmake.showConfigureWithDebuggerNotification": false,
+    "python.defaultInterpreterPath": "/opt/homebrew/bin/python3",
+    "[python]": {
+        "diffEditor.ignoreTrimWhitespace": false,
+        "editor.defaultColorDecorators": "never"
+    },
+    "[cpp]": {
+        "editor.defaultFormatter": "llvm-vs-code-extensions.vscode-clangd"
+    },
+    "files.associations": {
+        "*.py": "python"
+    },
+    "workbench.editor.empty.hint": "hidden",
+    "workbench.colorTheme": "GitHub Dark Default",
+    "workbench.colorCustomizations": {
+        "[GitHub Dark Default]": {
+            "editor.foreground": "#ffffff",
+            "foreground": "#f0f3f6",
+            "editorLineNumber.activeForeground": "#f0f3f6",
+            "editorLineNumber.foreground": "#8b949e",
+            "tab.activeForeground": "#ffffff",
+            "tab.inactiveForeground": "#b1bac4",
+            "sideBar.foreground": "#f0f3f6",
+            "sideBarTitle.foreground": "#ffffff",
+            "list.activeSelectionForeground": "#ffffff",
+            "list.inactiveSelectionForeground": "#f0f3f6",
+            "list.hoverForeground": "#f0f3f6",
+            "terminal.foreground": "#ffffff",
+            "statusBar.foreground": "#f0f3f6",
+            "titleBar.activeForeground": "#f0f3f6",
+            "breadcrumb.foreground": "#d2d8de",
+            "breadcrumb.focusForeground": "#ffffff",
+            "editorWidget.foreground": "#f0f3f6",
+            "input.foreground": "#ffffff",
+            "dropdown.foreground": "#f0f3f6",
+            "panelTitle.activeForeground": "#ffffff",
+            "panelTitle.inactiveForeground": "#b1bac4",
+            "gitDecoration.modifiedResourceForeground": "#d29922",
+            "gitDecoration.untrackedResourceForeground": "#3fb950"
+        }
+    },
+    "terminal.integrated.enableMultiLinePasteWarning": "never",
+    "terminal.integrated.inheritEnv": false,
+    "window.confirmSaveUntitledWorkspace": false,
+    "github.copilot.enable": {
+        "*": false
+    },
+    "claudeCode.preferredLocation": "panel",
+    "background.enabled": true,
+    "background.editor": {
+        "useFront": true,
+        "style": {
+            "background-position": "100% 100%",
+            "background-size": "auto",
+            "opacity": 0.6
+        },
+        "styles": [{}, {}, {}],
+        "images": [],
+        "interval": 0,
+        "random": false
+    },
+    "background.fullscreen": {
+        "images": [
+            "YOUR_WALLPAPER_PATH"
+        ],
+        "opacity": 0.3,
+        "size": "cover",
+        "position": "center",
+        "interval": 0,
+        "random": false
+    },
+    "background.panel": {
+        "images": [],
+        "opacity": 0.1,
+        "size": "cover",
+        "position": "center",
+        "interval": 0,
+        "random": false
+    },
+    "background.auxiliarybar": {
+        "images": [],
+        "opacity": 0.1,
+        "size": "cover",
+        "position": "center",
+        "interval": 0,
+        "random": false
+    },
+    "background.windowBackgrounds": [
+        "YOUR_WALLPAPER_PATH"
+    ],
+    "backgroundCover.imagePath": "YOUR_WALLPAPER_PATH",
+    "xk-theme.activePreset": "monokai-pro",
+    "xk-theme.backgroundOpacity": 0.15,
+    "xk-theme.backgroundSize": "cover",
+    "xk-theme.backgroundPosition": "center",
+    "markdown-preview-enhanced.enablePreviewZenMode": true
+}

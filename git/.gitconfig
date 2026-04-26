@@ -1,0 +1,11 @@
+[core]
+	hooksPath = ~/.git-hooks
+	quotepath = false
+[user]
+	email = YOUR_EMAIL@example.com
+	name = YOUR_NAME
+[filter "lfs"]
+	clean = git-lfs clean -- %f
+	smudge = git-lfs smudge -- %f
+	process = git-lfs filter-process
+	required = true
