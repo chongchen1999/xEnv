@@ -1,6 +1,5 @@
 {
     "editor.accessibilitySupport": "off",
-    "editor.fontSize": 13,
     "editor.inlayHints.enabled": "offUnlessPressed",
     "editor.formatOnSave": true,
     "editor.minimap.size": "fill",
@@ -28,7 +27,6 @@
         "*.py": "python"
     },
     "workbench.editor.empty.hint": "hidden",
-    "workbench.colorTheme": "GitHub Dark Default",
     "workbench.colorCustomizations": {
         "[GitHub Dark Default]": {
             "editor.foreground": "#ffffff",
@@ -65,13 +63,6 @@
     "claudeCode.preferredLocation": "panel",
     "background.enabled": true,
     "background.editor": {
-        "useFront": true,
-        "style": {
-            "background-position": "100% 100%",
-            "background-size": "auto",
-            "opacity": 0.6
-        },
-        "styles": [{}, {}, {}],
         "images": [],
         "interval": 0,
         "random": false
@@ -80,25 +71,23 @@
         "images": [
             "YOUR_WALLPAPER_PATH"
         ],
-        "opacity": 0.3,
+        "opacity": 0.12,
         "size": "cover",
         "position": "center",
         "interval": 0,
-        "random": false
+        "random": false,
+        "style": {
+            "filter": "blur(24px) brightness(0.35) saturate(1.15)",
+            "transform": "scale(1.05)"
+        }
     },
     "background.panel": {
         "images": [],
-        "opacity": 0.1,
-        "size": "cover",
-        "position": "center",
         "interval": 0,
         "random": false
     },
     "background.auxiliarybar": {
         "images": [],
-        "opacity": 0.1,
-        "size": "cover",
-        "position": "center",
         "interval": 0,
         "random": false
     },
@@ -110,5 +99,11 @@
     "xk-theme.backgroundOpacity": 0.15,
     "xk-theme.backgroundSize": "cover",
     "xk-theme.backgroundPosition": "center",
-    "markdown-preview-enhanced.enablePreviewZenMode": true
+    "markdown-preview-enhanced.enablePreviewZenMode": true,
+    "terminal.integrated.mouseWheelScrollSensitivity": 3,
+    "workbench.colorTheme": "GitHub Dark Default",
+    "gitlens.ai.model": "vscode",
+    "gitlens.ai.vscode.model": "copilot:gpt-4.1",
+    "remote.SSH.httpProxy": "YOUR_HTTP_PROXY",
+    "remote.SSH.httpsProxy": "YOUR_HTTPS_PROXY"
 }

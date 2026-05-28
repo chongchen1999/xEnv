@@ -51,6 +51,7 @@ zstyle ':completion:*' list-prompt %SScrolling active: %p%s
 zstyle ':completion:*' menu select=1
 
 # Aliases
+alias python='python3' # Use python3 as python
 alias ll='ls -lah'     # Detailed list of files
 alias la='ls -A'       # Show all files, including hidden
 alias ra='ranger --choosedir=$HOME/.rangerdir; LASTDIR=`cat $HOME/.rangerdir`; cd "$LASTDIR"'
